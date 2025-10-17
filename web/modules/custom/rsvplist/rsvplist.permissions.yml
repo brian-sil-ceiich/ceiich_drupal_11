@@ -1,0 +1,10 @@
+view rsvplist:
+  title: 'View RSVP List'
+  description: 'Permite al usuario ver la lista de RSVP'
+access rsvplist:
+  title: 'Access RSVP List'
+  description: 'Permite al usuario acceder la lista de RSVP'
+administer rsvplist:
+  title: 'Administer RSVP List'
+  description: 'Permite al usuario administrar la lista de RSVP'
+  restrict access: TRUE

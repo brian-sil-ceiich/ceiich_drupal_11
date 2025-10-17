@@ -1,0 +1,6 @@
+mymodule.simplecontentpage:
+  title: Brian Page Link
+  description: A simple custom page added by Brian.
+  route_name: mymodule.simplecontent
+  weight: 10
+  menu_name: main

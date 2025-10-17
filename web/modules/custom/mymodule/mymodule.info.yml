@@ -1,0 +1,5 @@
+name: 'My First Module'
+type: module
+core_version_requirement: ^11
+description: 'A simple custom module for Drupal 11.'
+package: 'Brian custom mudule'

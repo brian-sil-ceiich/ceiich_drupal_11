@@ -1,0 +1,68 @@
+<?php
+
+/**
+ * @file
+ * Install and update file
+ */
+
+ function rsvplist_schema() {
+   $schema['rsvplist'] = [
+     'description' => 'Guarda el rsvp list',
+     'fields' => [
+       'id' => [
+            'description' => 'La llave primaria',
+            'type' => 'serial',
+            'size' => 'small',
+            'unsigned' => TRUE,
+            'not null' => TRUE,
+       ],
+       'uid' => [
+            'description' => 'El User Id que ingresó el correo',
+            'type' => 'int',
+            'not null' => TRUE,
+            'default' => 0,
+       ],
+       'nid' => [
+            'description' => 'El Node Id que ingresó el correo',
+            'type' => 'int',
+            'unsigned' => TRUE,
+            'not null' => TRUE,
+            'default' => 0,
+       ],
+       'mail' => [
+            'description' => 'El mail que ingresó el correo',
+            'type' => 'varchar',
+            'length' => 64,
+            'not null' => FALSE,
+            'default' => '',
+       ],
+       'created' => [
+            'description' => 'El timestamp ingresó el correo',
+            'type' => 'int',
+            'not null' => TRUE,
+            'default' => 0,
+       ],
+     ],
+     'primary key' => ['id'],
+     'indexes' => [
+        'node' => ['nid'],
+        'node_user' => ['nid', 'uid'],
+     ],
+   ];
+
+   $schema['rsvplist_enabled'] = [
+     'description' => 'Guarda el rsvp list',
+     'fields' => [
+       'nid' => [
+            'description' => 'El Node Id que tiene rsvplist_enabled',
+            'type' => 'int',
+            'unsigned' => TRUE,
+            'not null' => TRUE,
+            'default' => 0,
+       ],
+     ],
+     'primary key' => ['nid'],
+   ];
+
+   return $schema;
+ }

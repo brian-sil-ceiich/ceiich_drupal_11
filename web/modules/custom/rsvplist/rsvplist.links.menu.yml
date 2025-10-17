@@ -1,0 +1,13 @@
+rsvplist.admin_settings_link:
+  title: 'RSVP List Settings'
+  description: 'Configure settings for the RSVP List module'
+  route_name: rsvplist.admin_settings
+  parent: system.admin_config_content
+  weight: 10
+
+rsvplist.report_link:
+  title: 'RSVP Lista del reporte'
+  description: 'View of the RSVP List module'
+  route_name: rsvplist.report
+  parent: system.admin_reports
+  weight: -5
